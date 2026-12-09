@@ -17,12 +17,12 @@ plugins:
           linux-amd64: f370949d29297e7749c6d8887cd0d04c09c6b2288eb8089940e2a5acbc958778
           linux-arm64: cd18927b91ac36e5b29278534764303ddc926155a28e8e718be1752119468098
     - locator:
-        id: com.palantir.godel-generate-plugin:generate-plugin:1.53.0
+        id: com.palantir.godel-generate-plugin:generate-plugin:1.54.0
         checksums:
-          darwin-amd64: c601aba00d16a06322c32274346e4014e20c58484618335cb6357682a59b9c99
-          darwin-arm64: 8ba7b58987b434e7845ecfc2cc6383dce6a672aa75f0a6a5fd013ea32852c93b
-          linux-amd64: fd8bd92c6f5f6db359b31ed48ccb39319195a61740256d4069b17d4c6546a1d6
-          linux-arm64: dbb11d21d09efeabf3f53904dbc7691fbd8ca44ad03cf0f1a8288859b79a42af
+          darwin-amd64: f9643fe97b1d269024dd1ad3bcd01ffbde2fa16a4de44536bcb590fa1a817bd7
+          darwin-arm64: 4d00e53483990c1f66b76ace7aeee3eb46a2a1f06d8ae982e1cf3091e0ec4f59
+          linux-amd64: f3bf67fcd2c47b42d370f4a367a12ac78d1b2d92b8ba8a0d079d35977cc4c6d7
+          linux-arm64: ccc76a7b9a487488d1f4d03aea995298d76d7ac649af9e09f6fca6ab3170ca5d
 environment:
   GOFLAGS: "-mod=vendor"
 exclude:
