@@ -21,9 +21,9 @@ require (
 	github.com/Djarvur/go-err113 v0.1.1
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/MirrexOne/unqueryvet v1.5.4
-	github.com/OpenPeeDeeP/depguard/v2 v2.2.1
+	github.com/OpenPeeDeeP/depguard/v2 v2.3.0
 	github.com/alecthomas/chroma/v2 v2.27.0
-	github.com/alecthomas/go-check-sumtype v0.3.1
+	github.com/alecthomas/go-check-sumtype v0.5.1-0.20260828200218-ae6904d28606
 	github.com/alexkohler/nakedret/v2 v2.0.6
 	github.com/alexkohler/prealloc v1.1.0
 	github.com/alingse/asasalint v0.0.11
@@ -47,7 +47,7 @@ require (
 	github.com/fatih/color v1.19.0
 	github.com/firefart/nonamedreturns v1.0.8
 	github.com/fzipp/gocyclo v0.6.0
-	github.com/ghostiam/protogetter v1.0.1
+	github.com/ghostiam/protogetter v1.0.2
 	github.com/go-critic/go-critic v0.15.0
 	github.com/go-viper/mapstructure/v2 v2.5.0
 	github.com/go-xmlfmt/xmlfmt v1.1.3
@@ -56,7 +56,7 @@ require (
 	github.com/golangci/asciicheck v0.5.0
 	github.com/golangci/dupl v0.0.0-20260401084720-c99c5cf5c202
 	github.com/golangci/go-printf-func-name v0.1.1
-	github.com/golangci/gofmt v0.0.0-20250704145412-3e58ba0443c6
+	github.com/golangci/gofmt v0.0.0-20260820135601-e84e05053792
 	github.com/golangci/golines v0.16.1
 	github.com/golangci/misspell v0.8.0
 	github.com/golangci/plugin-module-register v0.1.2
@@ -94,8 +94,8 @@ require (
 	github.com/mitchellh/go-homedir v1.1.0
 	github.com/moricho/tparallel v0.3.2
 	github.com/nakabonne/nestif v0.3.1
-	github.com/nishanths/exhaustive v0.13.0
-	github.com/nishanths/predeclared v0.2.2
+	github.com/nishanths/exhaustive v0.18.0
+	github.com/nishanths/predeclared v0.4.0
 	github.com/nmiyake/pkg/gofiles v1.2.0
 	github.com/nunnatsa/ginkgolinter v0.24.0
 	github.com/palantir/amalgomate v1.64.0
@@ -188,9 +188,9 @@ require (
 	github.com/go-toolsmith/astp v1.1.0 // indirect
 	github.com/go-toolsmith/strparse v1.1.0 // indirect
 	github.com/go-toolsmith/typep v1.1.0 // indirect
-	github.com/gobwas/glob v0.2.3 // indirect
+	github.com/gobwas/glob v1.0.0 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
-	github.com/golangci/golangci-lint/v2 v2.13.0 // indirect
+	github.com/golangci/golangci-lint/v2 v2.16.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/go-containerregistry v0.22.1 // indirect
 	github.com/gostaticanalysis/analysisutil v0.7.1 // indirect
