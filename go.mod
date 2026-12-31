@@ -153,7 +153,7 @@ require (
 	gopkg.in/yaml.v3 v3.0.1
 	honnef.co/go/tools v0.8.2
 	mvdan.cc/gofumpt v0.12.0
-	mvdan.cc/unparam v0.0.0-20261230232901-0b09e0915adb
+	mvdan.cc/unparam v0.0.0-20261231164348-ff0a9bd28854
 )
 
 require (
